@@ -1,0 +1,282 @@
+{
+  "back_rank": {
+    "count": 500,
+    "totalSeen": 39710,
+    "trueMinElo": 400,
+    "trueMaxElo": 1642,
+    "maxDepth": 5
+  },
+  "smothered": {
+    "count": 500,
+    "totalSeen": 4933,
+    "trueMinElo": 628,
+    "trueMaxElo": 1637,
+    "maxDepth": 4
+  },
+  "hook": {
+    "count": 500,
+    "totalSeen": 2305,
+    "trueMinElo": 656,
+    "trueMaxElo": 2023,
+    "maxDepth": 5
+  },
+  "arabian": {
+    "count": 500,
+    "totalSeen": 1640,
+    "trueMinElo": 524,
+    "trueMaxElo": 2010,
+    "maxDepth": 5
+  },
+  "vukovic": {
+    "count": 498,
+    "totalSeen": 498,
+    "trueMinElo": 894,
+    "trueMaxElo": 2215,
+    "maxDepth": 6
+  },
+  "dovetail": {
+    "count": 500,
+    "totalSeen": 890,
+    "trueMinElo": 776,
+    "trueMaxElo": 2175,
+    "maxDepth": 6
+  },
+  "kill_box": {
+    "count": 500,
+    "totalSeen": 1173,
+    "trueMinElo": 667,
+    "trueMaxElo": 2262,
+    "maxDepth": 4
+  },
+  "anastasia": {
+    "count": 500,
+    "totalSeen": 1690,
+    "trueMinElo": 536,
+    "trueMaxElo": 1800,
+    "maxDepth": 5
+  },
+  "boden": {
+    "count": 500,
+    "totalSeen": 774,
+    "trueMinElo": 434,
+    "trueMaxElo": 1803,
+    "maxDepth": 4
+  },
+  "double_bishop": {
+    "count": 500,
+    "totalSeen": 847,
+    "trueMinElo": 488,
+    "trueMaxElo": 1765,
+    "maxDepth": 3
+  },
+  "rainbow": {
+    "count": 500,
+    "totalSeen": 33088,
+    "trueMinElo": 489,
+    "trueMaxElo": 1920,
+    "maxDepth": 6
+  },
+  "max_lange": {
+    "count": 500,
+    "totalSeen": 47985,
+    "trueMinElo": 437,
+    "trueMaxElo": 1896,
+    "maxDepth": 5
+  },
+  "corridor": {
+    "count": 500,
+    "totalSeen": 54291,
+    "trueMinElo": 418,
+    "trueMaxElo": 1993,
+    "maxDepth": 5
+  },
+  "reti": {
+    "count": 500,
+    "totalSeen": 2288,
+    "trueMinElo": 705,
+    "trueMaxElo": 2185,
+    "maxDepth": 5
+  },
+  "triangle": {
+    "count": 500,
+    "totalSeen": 36809,
+    "trueMinElo": 468,
+    "trueMaxElo": 1990,
+    "maxDepth": 4
+  },
+  "greco": {
+    "count": 500,
+    "totalSeen": 33223,
+    "trueMinElo": 448,
+    "trueMaxElo": 1957,
+    "maxDepth": 7
+  },
+  "epaulette": {
+    "count": 500,
+    "totalSeen": 5934,
+    "trueMinElo": 472,
+    "trueMaxElo": 1971,
+    "maxDepth": 4
+  },
+  "stamma": {
+    "count": 500,
+    "totalSeen": 2092,
+    "trueMinElo": 635,
+    "trueMaxElo": 2151,
+    "maxDepth": 5
+  },
+  "anderssen": {
+    "count": 500,
+    "totalSeen": 3320,
+    "trueMinElo": 462,
+    "trueMaxElo": 2059,
+    "maxDepth": 4
+  },
+  "ladder": {
+    "count": 500,
+    "totalSeen": 5009,
+    "trueMinElo": 417,
+    "trueMaxElo": 1987,
+    "maxDepth": 5
+  },
+  "suffocation": {
+    "count": 500,
+    "totalSeen": 5169,
+    "trueMinElo": 677,
+    "trueMaxElo": 2201,
+    "maxDepth": 4
+  },
+  "damiano": {
+    "count": 500,
+    "totalSeen": 2370,
+    "trueMinElo": 678,
+    "trueMaxElo": 1922,
+    "maxDepth": 4
+  },
+  "david_goliath": {
+    "count": 500,
+    "totalSeen": 8809,
+    "trueMinElo": 661,
+    "trueMaxElo": 2202,
+    "maxDepth": 5
+  },
+  "balestra": {
+    "count": 500,
+    "totalSeen": 4830,
+    "trueMinElo": 631,
+    "trueMaxElo": 2081,
+    "maxDepth": 6
+  },
+  "opera": {
+    "count": 500,
+    "totalSeen": 10511,
+    "trueMinElo": 424,
+    "trueMaxElo": 2046,
+    "maxDepth": 5
+  },
+  "scholars_fools": {
+    "count": 500,
+    "totalSeen": 1222,
+    "trueMinElo": 427,
+    "trueMaxElo": 1540,
+    "maxDepth": 3
+  },
+  "kiss_of_death": {
+    "count": 500,
+    "totalSeen": 8956,
+    "trueMinElo": 720,
+    "trueMaxElo": 2232,
+    "maxDepth": 6
+  },
+  "double_knight": {
+    "count": 500,
+    "totalSeen": 5260,
+    "trueMinElo": 669,
+    "trueMaxElo": 2102,
+    "maxDepth": 4
+  },
+  "lolli": {
+    "count": 500,
+    "totalSeen": 6129,
+    "trueMinElo": 602,
+    "trueMaxElo": 1895,
+    "maxDepth": 5
+  },
+  "morphy": {
+    "count": 500,
+    "totalSeen": 985,
+    "trueMinElo": 673,
+    "trueMaxElo": 2144,
+    "maxDepth": 5
+  },
+  "swallows_tail": {
+    "count": 500,
+    "totalSeen": 2058,
+    "trueMinElo": 593,
+    "trueMaxElo": 2116,
+    "maxDepth": 5
+  },
+  "railroad": {
+    "count": 500,
+    "totalSeen": 3514,
+    "trueMinElo": 478,
+    "trueMaxElo": 2011,
+    "maxDepth": 6
+  },
+  "pillsbury": {
+    "count": 500,
+    "totalSeen": 6257,
+    "trueMinElo": 409,
+    "trueMaxElo": 1993,
+    "maxDepth": 5
+  },
+  "blackburne": {
+    "count": 500,
+    "totalSeen": 2444,
+    "trueMinElo": 681,
+    "trueMaxElo": 2106,
+    "maxDepth": 6
+  },
+  "legal": {
+    "count": 500,
+    "totalSeen": 802,
+    "trueMinElo": 843,
+    "trueMaxElo": 2165,
+    "maxDepth": 5
+  },
+  "mayet": {
+    "count": 500,
+    "totalSeen": 3148,
+    "trueMinElo": 454,
+    "trueMaxElo": 1993,
+    "maxDepth": 4
+  },
+  "corner_mate": {
+    "count": 386,
+    "totalSeen": 386,
+    "trueMinElo": 509,
+    "trueMaxElo": 2137,
+    "maxDepth": 6
+  },
+  "blind_swine": {
+    "count": 500,
+    "totalSeen": 937,
+    "trueMinElo": 502,
+    "trueMaxElo": 1973,
+    "maxDepth": 4
+  },
+  "king_queen": {
+    "count": 44,
+    "totalSeen": 44,
+    "trueMinElo": 399,
+    "trueMaxElo": 1616,
+    "maxDepth": 3
+  },
+  "king_rook": {
+    "count": 144,
+    "totalSeen": 144,
+    "trueMinElo": 400,
+    "trueMaxElo": 1353,
+    "maxDepth": 4
+  }
+}
